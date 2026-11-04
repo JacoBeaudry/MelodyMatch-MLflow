@@ -1,2 +1,2 @@
 # projet-musical-IA-mlflow
-MLFlow de Jacob Beaudry
+Création de l'environnment MLFlow + DagsHub de Jacob Beaudry
